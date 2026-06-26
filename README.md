@@ -13,9 +13,15 @@ Whether you’re managing personal funds or making frequent transfers, this wall
 Core Features:
 
 Send and receive SOL in seconds
+
 Real-time SOL/USD price tracking
+
 Detailed transaction history
+
 Secure membership system with renewal options
+
 Clean, responsive design for all devices
+
 Optimized for performance and accuracy
+
 Experience the next level of digital finance with a wallet that puts you in control of your Solana holdings.
